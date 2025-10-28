@@ -1,0 +1,52 @@
+local_backend: true
+backend:
+  name: git-gateway
+media_folder: "assets/img"
+public_folder: "/assets/img"
+
+collections:
+  - name: "conteudo"
+    label: "Conteúdo do Site"
+    files:
+      - file: "content/site.json"
+        label: "Site (textos e imagens)"
+        name: "site"
+        fields:
+          - {label: "Nome da marca", name: "brand.name", widget: "string"}
+          - {label: "WhatsApp (URL)", name: "brand.whatsapp", widget: "string"}
+          - {label: "E-mail", name: "brand.email", widget: "string"}
+          - {label: "Endereço", name: "brand.address", widget: "string"}
+
+          - {label: "Hero — Eyebrow", name: "hero.eyebrow", widget: "string"}
+          - {label: "Hero — Título", name: "hero.title", widget: "string"}
+          - {label: "Hero — Subtítulo", name: "hero.subtitle", widget: "text"}
+          - {label: "Hero — CTA Primário", name: "hero.cta_primary", widget: "string"}
+          - {label: "Hero — CTA Secundário", name: "hero.cta_secondary", widget: "string"}
+          - {label: "Hero — Destaques", name: "hero.highlights", widget: "list", field: {label: Item, name: item, widget: string}}
+          - {label: "Hero — Imagem", name: "hero.image", widget: "image"}
+
+          - {label: "Sobre — Título", name: "about.title", widget: "string"}
+          - {label: "Sobre — Badge", name: "about.badge", widget: "string"}
+          - {label: "Sobre — Texto", name: "about.text", widget: "text"}
+          - {label: "Sobre — Tags", name: "about.tags", widget: "list", field: {label: Tag, name: tag, widget: string}}
+
+          - {label: "Serviços — Título", name: "services.title", widget: "string"}
+          - label: "Serviços — Itens"
+            name: "services.items"
+            widget: "list"
+            fields:
+              - {label: "Código", name: "code", widget: "string"}
+              - {label: "Título", name: "title", widget: "string"}
+              - {label: "Texto", name: "text", widget: "text"}
+
+          - {label: "Portfólio — Título", name: "portfolio.title", widget: "string"}
+          - label: "Portfólio — Itens"
+            name: "portfolio.items"
+            widget: "list"
+            fields:
+              - {label: "Título", name: "title", widget: "string"}
+              - {label: "Descrição", name: "text", widget: "text"}
+              - {label: "Imagem", name: "image", widget: "image"}
+
+          - {label: "Contato — Título", name: "contact.title", widget: "string"}
+          - {label: "Contato — Map Embed", name: "contact.map_embed", widget: "text"}

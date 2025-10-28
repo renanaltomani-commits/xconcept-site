@@ -1,0 +1,17 @@
+[build]
+  publish = "."
+  command = ""
+
+# Ensure /admin resolves with trailing slash
+[[redirects]]
+  from = "/admin"
+  to = "/admin/"
+  status = 301
+
+# Security headers (basic)
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "SAMEORIGIN"

@@ -1,0 +1,77 @@
+{
+  "brand": {
+    "name": "XConcept Engineering",
+    "whatsapp": "https://wa.me/5511991616762",
+    "email": "renan.altomani@xconcept.eng.br",
+    "address": "Avenida Andromeda, 885 – Alphaville – Sala 1123 – Barueri – São Paulo – Brasil • Condomínio Brascan"
+  },
+  "hero": {
+    "eyebrow": "Engenharia para o setor automotivo",
+    "title": "Automação, Layout Fabril e Simulação de Robôs com precisão industrial",
+    "subtitle": "Projetos mecânicos, processos de automação e validação virtual para integradoras e montadoras. 23+ anos de experiência entregando produtividade, qualidade e segurança.",
+    "cta_primary": "Solicitar contato técnico",
+    "cta_secondary": "Ver projetos",
+    "highlights": [
+      "Projetos mecânicos",
+      "Layout fabril",
+      "Simulação de robôs",
+      "Processos de automação"
+    ],
+    "image": "assets/img/hero-industria.jpg"
+  },
+  "about": {
+    "title": "Engenharia com experiência e precisão",
+    "badge": "23+ anos no automotivo",
+    "text": "A XConcept Engineering apoia integradoras e montadoras com soluções completas em engenharia de automação. Unimos método, simulação virtual e engenharia de processo para garantir ciclos, segurança e qualidade antes do comissionamento.",
+    "tags": [
+      "Normas e segurança",
+      "Validação digital",
+      "Balanceamento de linha",
+      "Documentação técnica"
+    ]
+  },
+  "services": {
+    "title": "Nossas especialidades",
+    "items": [
+      {
+        "code": "PM",
+        "title": "Projetos Mecânicos",
+        "text": "Dispositivos, estruturas e equipamentos para solda e montagem. Do conceito ao detalhamento 3D/2D."
+      },
+      {
+        "code": "LF",
+        "title": "Layout Fabril",
+        "text": "Fluxo, ergonomia e segurança. Otimização de células robotizadas e postos manuais."
+      },
+      {
+        "code": "SR",
+        "title": "Simulação de Robôs",
+        "text": "Alcance, tempo de ciclo e validação de processo em ambiente virtual."
+      },
+      {
+        "code": "PA",
+        "title": "Processos de Automação",
+        "text": "Definição de sequência, balanceamento, padrões e suporte à integração."
+      }
+    ]
+  },
+  "portfolio": {
+    "title": "Projetos realizados",
+    "items": [
+      {
+        "title": "Layout de linha de solda — Fábrica de carrocerias",
+        "text": "Estudo de implantação, corredores de segurança, malhas de alcance e definição de estações de solda.",
+        "image": "assets/img/portfolio-linha-solda.jpg"
+      },
+      {
+        "title": "Simulação robótica — Estação de montagem lateral",
+        "text": "Validação de tempos de ciclo, troca de ferramentas e colisões antes da fabricação.",
+        "image": "assets/img/portfolio-simulacao.jpg"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Fale com um engenheiro",
+    "map_embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.651!2d-46.65!3d-23.58!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z!5e0!3m2!1spt-BR!2sBR!4v0000000000"
+  }
+}

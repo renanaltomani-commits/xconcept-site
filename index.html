@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>XConcept Engineering — Automação, Layout Fabril, Simulação de Robôs</title>
+  <meta name="description" content="XConcept Engineering: projetos mecânicos, layout fabril, simulação de robôs e processos de automação para integradoras e montadoras do setor automobilístico." />
+  <meta name="theme-color" content="#1C295C" />
+  <meta property="og:title" content="XConcept Engineering" />
+  <meta property="og:description" content="Engenharia de automação e layout industrial com 23+ anos de experiência no setor automotivo." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/og-image.png" />
+  <meta property="og:url" content="https://xconcept.eng.br" />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script defer src="assets/js/main.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "XConcept Engineering",
+    "url": "https://xconcept.eng.br",
+    "logo": "assets/img/logo.png",
+    "sameAs": ["https://www.linkedin.com/company/xconcept"],
+    "description": "Projetos de automação industrial, layout fabril, simulação de robôs e processos para integradoras e montadoras.",
+    "address": {"@type":"PostalAddress","addressCountry":"BR"}
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <img src="assets/img/logo.png" alt="Logotipo XConcept" />
+        <span class="name" id="brand-name">XConcept Engineering</span>
+      </div>
+      <nav class="menu" aria-label="Navegação primária">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#portfolio">Projetos</a>
+        <a href="#contato">Contato</a>
+        <a class="btn" href="https://wa.me/5511991616762" target="_blank" rel="noopener">WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow" id="hero-eyebrow">Engenharia para o setor automotivo</div>
+          <h1 id="hero-title">Automação, Layout Fabril e Simulação de Robôs com precisão industrial</h1>
+          <p class="lead" id="hero-subtitle">Projetos mecânicos, processos de automação e validação virtual para integradoras e montadoras. 23+ anos de experiência entregando produtividade, qualidade e segurança.</p>
+          <div class="stack" style="margin:1.1rem 0 1.4rem">
+            <a class="btn" id="cta-primary" href="#contato">Solicitar contato técnico</a>
+            <a class="btn outline" id="cta-secondary" href="#portfolio">Ver projetos</a>
+          </div>
+          <div class="pillbar" aria-label="Destaques" id="hero-highlights">
+            <span class="pill">Projetos mecânicos</span>
+            <span class="pill">Layout fabril</span>
+            <span class="pill">Simulação de robôs</span>
+            <span class="pill">Processos de automação</span>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img id="hero-image" src="assets/img/hero-industria.jpg" alt="Célula robotizada em linha de montagem" />
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre">
+      <div class="container">
+        <div class="sec-head">
+          <h2 id="about-title">Engenharia com experiência e precisão</h2>
+          <span class="badge" id="about-badge">23+ anos no automotivo</span>
+        </div>
+        <div class="grid-2">
+          <p class="muted" id="about-text">A XConcept Engineering apoia integradoras e montadoras...</p>
+          <div class="stack" id="about-tags">
+            <div class="pill">Normas e segurança</div>
+            <div class="pill">Validação digital</div>
+            <div class="pill">Balanceamento de linha</div>
+            <div class="pill">Documentação técnica</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" aria-labelledby="servicos-title">
+      <div class="container">
+        <div class="sec-head"><h2 id="servicos-title">Nossas especialidades</h2></div><div id="services-root" class="grid-4"></div>
+        </div>
+    </section>
+
+    <!-- PORTFÓLIO -->
+    <section id="portfolio" aria-labelledby="portfolio-title">
+      <div class="container">
+        <div class="sec-head"><h2 id="portfolio-title">Projetos realizados</h2></div><div id="portfolio-root"></div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="contact" aria-labelledby="contato-title">
+      <div class="container">
+        <div class="sec-head"><h2 id="contato-title">Fale com um engenheiro</h2></div>
+        <div class="grid-2">
+          <form action="https://formsubmit.co/renan.altomani@xconcept.eng.br" method="POST" aria-label="Formulário de contato">
+            <div>
+              <label for="nome">Nome</label>
+              <input id="nome" name="nome" required placeholder="Seu nome" />
+            </div>
+            <div>
+              <label for="empresa">Empresa</label>
+              <input id="empresa" name="empresa" placeholder="Nome da empresa" />
+            </div>
+            <div>
+              <label for="email">E-mail</label>
+              <input id="email" name="email" type="email" required placeholder="seu@email.com" />
+            </div>
+            <div>
+              <label for="telefone">Telefone / WhatsApp</label>
+              <input id="telefone" name="telefone" inputmode="tel" placeholder="(xx) xxxxx-xxxx" />
+            </div>
+            <div class="full">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" required placeholder="Conte-nos sobre o projeto"></textarea>
+            </div>
+            <div>
+              <button class="btn" type="submit">Enviar mensagem</button>
+            </div>
+            <div>
+              <a class="btn outline" href="https://wa.me/5511991616762" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+            </div>
+          </form>
+          <div class="card">
+            <h3>Localização</h3>
+            <p class="muted" id="address">Avenida Andromeda, 885 – Alphaville – Sala 1123 – Barueri – São Paulo – Brasil • Condomínio Brascan</p>
+            <iframe class="map" title="Mapa" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.651!2d-46.65!3d-23.58!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z!5e0!3m2!1spt-BR!2sBR!4v0000000000" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+    <!-- OBRIGADO -->
+    <section id="obrigado" class="contact" aria-label="Mensagem de agradecimento" style="display:none">
+      <div class="container">
+        <div class="sec-head"><h2>Obrigado pelo contato!</h2></div>
+        <p class="muted">Recebemos sua mensagem e retornaremos em breve.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap">
+      <small>© 2025 XConcept Engineering — Todos os direitos reservados</small>
+      <div class="stack">
+        <a href="#">Política de privacidade</a>
+        <span>•</span>
+        <a href="#">Termos de uso</a>
+      </div>
+    </div>
+  </footer>
+
+<script>
+async function loadContent(){
+  try {
+    const res = await fetch('content/site.json', {cache:'no-store'});
+    const data = await res.json();
+
+    // Brand
+    document.getElementById('brand-name').textContent = data.brand.name || 'XConcept Engineering';
+    // WhatsApp links
+    document.querySelectorAll('a[href^="https://wa.me/"]').forEach(a=> a.href = data.brand.whatsapp || a.href);
+
+    // Hero
+    document.getElementById('hero-eyebrow').textContent = data.hero.eyebrow;
+    document.getElementById('hero-title').textContent = data.hero.title;
+    document.getElementById('hero-subtitle').textContent = data.hero.subtitle;
+    document.getElementById('cta-primary').textContent = data.hero.cta_primary;
+    document.getElementById('cta-secondary').textContent = data.hero.cta_secondary;
+    document.getElementById('hero-image').src = data.hero.image;
+
+    const highlights = document.getElementById('hero-highlights'); highlights.innerHTML='';
+    (data.hero.highlights || []).forEach(t=>{
+      const span = document.createElement('span'); span.className='pill'; span.textContent=t; highlights.appendChild(span);
+    });
+
+    // About
+    document.getElementById('about-title').textContent = data.about.title;
+    document.getElementById('about-badge').textContent = data.about.badge;
+    document.getElementById('about-text').textContent = data.about.text;
+    const aboutTags = document.getElementById('about-tags'); aboutTags.innerHTML='';
+    (data.about.tags || []).forEach(t=>{
+      const div = document.createElement('div'); div.className='pill'; div.textContent=t; aboutTags.appendChild(div);
+    });
+
+    // Services
+    document.getElementById('servicos-title').textContent = data.services.title;
+    const servicesRoot = document.getElementById('services-root'); servicesRoot.innerHTML='';
+    (data.services.items || []).forEach(s=>{
+      const art = document.createElement('article'); art.className='card'; art.setAttribute('aria-labelledby', s.code);
+      art.innerHTML = `<div class="icon">${s.code}</div><h3 id="${s.code}">${s.title}</h3><p class="muted">${s.text}</p>`;
+      servicesRoot.appendChild(art);
+    });
+
+    // Portfolio
+    document.getElementById('portfolio-title').textContent = data.portfolio.title;
+    const portRoot = document.getElementById('portfolio-root'); portRoot.innerHTML='';
+    (data.portfolio.items || []).forEach((p, i)=>{
+      const wrap = document.createElement('div'); wrap.className='portfolio-item card'; if(i>0) wrap.style.marginTop='1rem';
+      if(i % 2 === 0){
+        wrap.innerHTML = `<img src="${p.image}" alt="${p.title}" /><div><h3>${p.title}</h3><p class="muted">${p.text}</p></div>`;
+      } else {
+        wrap.innerHTML = `<div><h3>${p.title}</h3><p class="muted">${p.text}</p></div><img src="${p.image}" alt="${p.title}" />`;
+      }
+      portRoot.appendChild(wrap);
+    });
+
+    // Contact
+    document.getElementById('contato-title').textContent = data.contact.title;
+    document.getElementById('address').textContent = data.brand.address;
+    document.querySelector('iframe.map').src = data.contact.map_embed;
+
+  } catch(e){ console.error('Erro ao carregar conteúdo', e); }
+}
+document.addEventListener('DOMContentLoaded', loadContent);
+</script>
+
+</body>
+</html>
